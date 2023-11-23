@@ -1,0 +1,1 @@
+![diagramaDePacotes_page-0001 (1)](https://github.com/SilasRSA/Chat/assets/129680794/020f90a4-d986-4a03-82d4-b15efabaddb4)
