@@ -1,4 +1,4 @@
- # Troca de mensagens instantâneas
+ # QuickTalk, sua aplicação de troca de mensagens instantâneas
 
 O troca de mensagens instantâneas é um aplicativo de troca de conteúdo, desde textos, imagens, áudios, animações e vídeos, assim oferecendo que seus usuários se conectem e compartilhem bons momentos de forma rápida e eficaz.
 
