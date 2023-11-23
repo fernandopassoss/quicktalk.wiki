@@ -1,1 +1,1 @@
-![DIAGRAMA-CASOSDEUSO](https://github.com/fernandopassoss/quicktalk/assets/129680794/f6122a85-8271-44fa-81a4-dfd3c70a93fd)
+![DIAGRAMA-CLASSES](https://github.com/fernandopassoss/quicktalk/assets/129680794/29c5e363-fc76-4b1f-a809-e543e2ed80ef)
